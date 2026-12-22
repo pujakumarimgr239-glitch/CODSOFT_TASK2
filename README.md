@@ -1,6 +1,6 @@
 # Task 2: Exploratory Data Analysis (CodSoft Data Analytics Internship)
 
-**Dataset:** Titanic (cleaned in Task 1)
+**Dataset:** Titanic (cleaned in Task 1)  
 **Tools:** Python, Pandas, NumPy, Google Colab
 
 ## Steps
